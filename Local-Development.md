@@ -20,6 +20,7 @@ Start : `python3 LabelServer.py`
 It's a docker container responsible for the frontend in react  
 Port : `5173`  
 Directory : `/Ui/frontend`
+Build : `docker build -t react-app .`
 Start : `docker run -p 5173:5173 react-app`
 
 ## Build assets for development
