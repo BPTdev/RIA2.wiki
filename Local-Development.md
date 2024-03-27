@@ -13,7 +13,7 @@ Start : `php artisan serve --port=5170`
 ### Label Server  
 It's the server responsible for handling the requests and responses to the different labels detection components  
 Port : `5171`   
-Directory : `/`  
+Directory : `/LabelDetection`  
 Start : `python3 LabelServer.py`  
 
 ### Frontend  
